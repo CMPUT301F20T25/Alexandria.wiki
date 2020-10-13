@@ -1,3 +1,3 @@
-[link Introduction] (https://github.com/CMPUT301F20T25/Alexandria/wiki) \n
+[link Introduction] (github.com/CMPUT301F20T25/Alexandria/wiki) 
 Team
 Deployment
