@@ -1,4 +1,6 @@
-Welcome to the Alexandria wiki! Alexandria is an android application for...
+Welcome to Alexandria, an android application for...
+
+## Diagrams
 
 ## Team
 
