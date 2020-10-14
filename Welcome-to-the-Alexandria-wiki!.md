@@ -1,8 +1,7 @@
-# Introduction
 
 Alexandria is an android application for...
 
-# Team
+## Team
 
 Hank Lu <br/>
 Haiyue Bi <br/>
