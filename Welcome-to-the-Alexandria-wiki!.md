@@ -1,8 +1,8 @@
-# [Introduction](#introduction)
+# Introduction
 
 Alexandria is an android application for...
 
-# [Team](#team)
+# Team
 
 Hank Lu <br/>
 Haiyue Bi <br/>
@@ -10,6 +10,6 @@ Xueying Luo <br/>
 Kyla Wong <br/>
 Han Wu <br/>
 
-# [Deployment](#deployment)
+# Deployment
 
 
