@@ -1,5 +1,1 @@
-## Part 1
-N/A 
-
-## Part 2
-![](
+[Copy of original work]()
