@@ -12,4 +12,11 @@ Han Wu <br/>
 
 # Deployment
 
+## Part1
+N/A
+
+## Part2
+Product Backlog<br/>
+User Interface Mockups and Storyboard Sequences<br/>
+Object-Oriented Analysis by UML diagram<br/>
 
