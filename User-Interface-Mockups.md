@@ -1,6 +1,6 @@
 ## Interface Layout descriptions:<br/>
 
 [Link to original work](https://lucid.app/documents/view/65ea6b1d-ebdf-47a5-b4ab-663297c26407)
-![](https://lucid.app/publicSegments/view/6fa87133-5f41-456f-9657-e1e54936a8b2)
+![](https://user-images.githubusercontent.com/60019291/96310998-c0a5d700-0fc5-11eb-97e7-ae8f0acb1564.png)
 
 ## Use Cases:<br/>
