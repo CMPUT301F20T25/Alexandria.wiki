@@ -17,6 +17,7 @@ N/A
 
 ## Part2
 Product Backlog<br/>
-User Interface Mockups and Storyboard Sequences<br/>
+User Interface Mockups<br/>
+Storyboard Sequences<br/>
 Object-Oriented Analysis by UML diagram<br/>
 
