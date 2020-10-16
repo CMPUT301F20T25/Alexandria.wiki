@@ -1,4 +1,4 @@
-**Points Total:**
+**Points Total:204**
 
 **Points Completed:**
 
