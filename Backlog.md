@@ -42,7 +42,13 @@
 |US 05.03.01|As a borrower, I want to be notified of an accepted request.|5|High|
 |US 05.04.01|As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username.|3|Medium|
 
+### Borrowing
+| User Story ID|Description|Story Points |Risk level
+| :- | :- |:-|:-|
 
+|US 06.01.01|As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed.|13|High |
+|US 06.02.01|As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it.|13|High|
+|US 06.03.01|As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username.|3|Medium|
 
 
 
