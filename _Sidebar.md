@@ -1,4 +1,20 @@
-[Project Description](https://github.com/CMPUT301F20T25/Alexandria/wiki) <br/>
-[Team](https://github.com/CMPUT301F20T25/Alexandria/wiki/Welcome-to-the-Alexandria-wiki!#team) <br/>
-[Deployment](https://github.com/CMPUT301F20T25/Alexandria/wiki/Welcome-to-the-Alexandria-wiki!#deployment) <br/>
-[Product Backlog](https://github.com/CMPUT301F20T25/Alexandria/wiki/Backlog)<br/>
+[Home](https://github.com/CMPUT301F20T25/Alexandria/wiki)
+ * [About](https://github.com/CMPUT301F20T25/Alexandria/wiki#about)
+ * [Team](https://github.com/CMPUT301F20T25/Alexandria/wiki#team)
+ * [Deployment](https://github.com/CMPUT301F20T25/Alexandria/wiki#deployment) 
+
+[Documentation](https://github.com/CMPUT301F20T25/Alexandria/wiki/Documentation)
+ * [JavaDocs](https://github.com/CMPUT301F20T25/Alexandria/wiki/Documentation#javadocs)
+ * [UML Diagram](https://github.com/CMPUT301F20T25/Alexandria/wiki/Documentation#uml-diagram)
+ * [Storyboard Sequence](https://github.com/CMPUT301F20T25/Alexandria/wiki/Documentation#storyboard-sequence)
+ * [Interface Mockups](https://github.com/CMPUT301F20T25/Alexandria/wiki/Documentation#interface-mockups)
+ * [Product Backlog](https://github.com/CMPUT301F20T25/Alexandria/wiki/Documentation#backlog)
+   * [Books](https://github.com/CMPUT301F20T25/Alexandria/wiki/Documentation#books)
+   * [User Profile](https://github.com/CMPUT301F20T25/Alexandria/wiki/Documentation#user-profile)
+   * [Searching](https://github.com/CMPUT301F20T25/Alexandria/wiki/Documentation#searching)
+   * [Requesting](https://github.com/CMPUT301F20T25/Alexandria/wiki/Documentation#requesting)
+   * [Accepting](https://github.com/CMPUT301F20T25/Alexandria/wiki/Documentation#accepting)
+   * [Borrowing](https://github.com/CMPUT301F20T25/Alexandria/wiki/Documentation#borrowing)
+   * [Returning](https://github.com/CMPUT301F20T25/Alexandria/wiki/Documentation#returning)
+   * [Photographs](https://github.com/CMPUT301F20T25/Alexandria/wiki/Documentation#photographs)
+   * [Location](https://github.com/CMPUT301F20T25/Alexandria/wiki/Documentation#location)
