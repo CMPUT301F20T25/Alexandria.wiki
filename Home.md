@@ -1,4 +1,4 @@
-Welcome to Alexandria, an android application for...
+Welcome to Alexandria, the android application that allows you to record and loan your books. 
 
 ## Team
 
@@ -9,3 +9,4 @@ Kyla Wong <br/>
 Han Wu <br/>
 
 ## Deployment
+
