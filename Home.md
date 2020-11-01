@@ -9,4 +9,6 @@ Kyla Wong <br/>
 Han Wu <br/>
 
 ## Deployment
+Built and tested on Android Studio 4.1
 
+Clone this repository then run the project on either an emulator or physical device. 
