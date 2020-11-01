@@ -4,7 +4,7 @@
  * [Deployment](https://github.com/CMPUT301F20T25/Alexandria/wiki#deployment) 
 
 Documentation
- * [Interface Mockups](https://github.com/CMPUT301F20T25/Alexandria/wiki/User-Interface-Mockups)
+ * [Interface Mockups](https://github.com/CMPUT301F20T25/Alexandria/wiki/Interface-Mockups)
  * [UML Diagram](https://github.com/CMPUT301F20T25/Alexandria/wiki/UML-diagram)
  * [Storyboard Sequence](https://github.com/CMPUT301F20T25/Alexandria/wiki/Storyboard)
  * [Product Backlog](https://github.com/CMPUT301F20T25/Alexandria/wiki/Backlog) 
