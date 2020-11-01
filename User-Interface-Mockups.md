@@ -6,7 +6,7 @@ Link to original document: https://lucid.app/documents/view/65ea6b1d-ebdf-47a5-b
 
 *Related User Stories: US 02.01.01*
 <br/> <br/>
-When the app is first opened the user will be presented with a login screen whereupon they can login with existing credentials or sign-up with new ones. If a user is signing up, their username is checked against the database to ensure it is unique, and after successfully signing up they are automatically logged in. Upon logging in, a user is sent to the home page of the app where they can navigate to their [book shelves](#book-shelves), the [search bar](search), or their [account](#my-account). 
+When the app is first opened the user will be presented with a login screen whereupon they can login with existing credentials or sign-up with new ones. If a user is signing up, their username is checked against the database to ensure it is unique, and after successfully signing up they are automatically logged in. Upon logging in, a user is sent to the home page of the app where they can navigate to their [book shelves](#book-shelves), the [search bar](#search), or their [account](#my-account). 
 
 ## Search
 <img src="https://github.com/CMPUT301F20T25/Alexandria/blob/main/doc/.github/images/mockups_search.jpeg" width=700>
