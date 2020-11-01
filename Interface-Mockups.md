@@ -1,4 +1,4 @@
-![User Interface Mockups](https://github.com/CMPUT301F20T25/Alexandria/blob/main/doc/.github/images/mockups_whole.jpeg)
+![Interface Mockups](https://github.com/CMPUT301F20T25/Alexandria/blob/main/doc/.github/images/mockups_whole.jpeg)
 Link to original document: https://lucid.app/documents/view/65ea6b1d-ebdf-47a5-b4ab-663297c26407
 
 ## Login/Signup and Home
