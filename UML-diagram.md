@@ -1,2 +1,2 @@
 ![UML diagram](https://github.com/CMPUT301F20T25/Alexandria/blob/main/doc/.github/images/UMLDiagram_whole.jpeg)
-Link to original work: https://lucid.app/invitations/accept/de1cd503-c11f-44d1-9bd8-0b4eee9a9359
+Link to original document: https://lucid.app/invitations/accept/de1cd503-c11f-44d1-9bd8-0b4eee9a9359
