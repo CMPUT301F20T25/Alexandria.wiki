@@ -1,1 +1,2 @@
-add storyboard...
+![Storyboard Sequences](https://github.com/CMPUT301F20T25/Alexandria/blob/main/doc/.github/images/storyboard_whole.jpeg)
+Link to original document: https://lucid.app/invitations/accept/c5f12855-c022-4e51-9bae-eb86f71dd476 (on page 2)
