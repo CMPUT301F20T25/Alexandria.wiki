@@ -1,7 +1,7 @@
-**Points Total: 204**
+<!-- **Points Total: 204**
 
 **Points Completed:**
-
+-->
 ### Books:
 |User Story ID|Description|Story Points |Risk level
 | :-  | :- |:- |:-|
