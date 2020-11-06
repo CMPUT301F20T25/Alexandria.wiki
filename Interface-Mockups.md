@@ -2,7 +2,7 @@
 Link to original document: https://lucid.app/documents/view/65ea6b1d-ebdf-47a5-b4ab-663297c26407
 
 ## Login/Signup and Home
-<img src="https://github.com/CMPUT301F20T25/Alexandria/blob/main/doc/.github/images/mockups_login:signup:home.jpeg" width=500>
+<img src="https://github.com/CMPUT301F20T25/Alexandria/blob/main/doc/.github/images/mockups_loginHome.jpeg" width=500>
 
 *Related User Stories: US 02.01.01*
 <br/> <br/>
