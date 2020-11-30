@@ -6,5 +6,5 @@
 Documentation
  * [Interface Mockups](https://github.com/CMPUT301F20T25/Alexandria/wiki/Interface-Mockups)
  * [UML Diagram](https://github.com/CMPUT301F20T25/Alexandria/wiki/UML-diagram)
- * [Storyboard Sequence](https://github.com/CMPUT301F20T25/Alexandria/wiki/Storyboard)
+ * [Javadocs](https://cmput301f20t25.github.io/Alexandria/)
  * [Product Backlog](https://github.com/CMPUT301F20T25/Alexandria/wiki/Backlog) 
